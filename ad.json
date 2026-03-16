@@ -1,0 +1,16 @@
+{
+  "ativo": false,
+  "versao": "1.0",
+  "anuncio": {
+    "imagem_url": "https://via.placeholder.com/420x180/6c63ff/ffffff?text=Seu+Parceiro+Aqui",
+    "link_destino": "https://seusite.com.br",
+    "texto_alt": "Conheça o melhor curso para concursos",
+    "texto_cta": "Saiba mais →",
+    "duracao_splash": 5
+  },
+  "config": {
+    "mostrar_splash": true,
+    "pode_pular": true,
+    "tempo_para_pular": 3
+  }
+}
